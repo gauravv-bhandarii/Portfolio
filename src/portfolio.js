@@ -10,7 +10,7 @@ export const greeting = {
 };
 
 export const socialMediaLinks = {
-  github: "",
+  github: "https://github.com/gauravv-bhandarii",
   linkedin: "https://www.linkedin.com/in/gaurav-bhandari-0bb910247",
   gmail: "gauravv0021@email.com",
 };
